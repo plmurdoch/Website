@@ -30,7 +30,11 @@
     },
     "jsonpath": {
       "underscore": "^1.13.8"
-    }
+    },
+    "svgo": "^2.8.3",
+    "websocket-driver": "^0.8.1",
+    "glob": "^14.0.6",
+    "css-what": "^8.1.0"
   },
   "scripts": {
     "start": "react-scripts start",
